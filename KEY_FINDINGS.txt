@@ -1,9 +1,0 @@
-SYNTHETIC PRACTICE DATASET – NOT REAL BUSINESS DATA
-Rows: 1000
-Columns: 13
-Total revenue: 454,339.24
-Average transaction amount: 454.34
-Top revenue category: Electronics
-Most units sold product: Jeans
-Most frequent age group: 36–45
-Most transactions by gender: Female
