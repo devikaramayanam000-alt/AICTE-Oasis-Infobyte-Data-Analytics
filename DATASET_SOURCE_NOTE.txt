@@ -1,0 +1,1 @@
+This project package uses a reproducible synthetic dataset generated for beginner practice. It is intentionally disclosed as simulated data and must not be represented as an authentic retailer dataset. If the internship requires a self-sourced real dataset, replace this CSV with a permitted dataset and rerun all analyses.
