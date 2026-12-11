@@ -1,0 +1,526 @@
+Customer_ID,Name,Gender,Age,City,Signup_Date,Purchase_Amount,Rating,Payment_Method
+C1027,Meena Sharma,M,25,hyderabad,19/12/2023,"$2,528",,upi
+C1436,Priya Reddy,Female,37,Hyderabad,27/02/2024,3135,4,upi
+C1271,Sneha Reddy,male,37,kolkata,"March 19, 2022",2636,5,Debit Card
+C1180,Lakshmi Gupta,F,67,Bengaluru ,"June 15, 2024","$2,184",4,credit card
+C1299,Ravi Kumar,Male,45,,17/09/2022,,5,debit card
+C1239,Ravi Reddy,Male,28,Mumbai,"January 09, 2023",2656,3,CASH
+C1479,Kavya Patel,Female,59,bengaluru,2022-03-31,"$2,282",5,debit card
+C1081,Arjun Patel,Female ,29,Chennai ,2022-05-27,2084,4,credit card
+C1247,Karthik Patel,Female,37,Chennai,25/04/2024,2582.5,,Credit Card
+C1136,Rahul Menon,FEMALE,26,delhi,18/08/2023,3066.5,2,Credit Card
+C1016,Priya Singh,MALE,,MUMBAI,2023-05-29,,1,credit card
+C1270,Pooja Sharma,MALE,35,Delhi ,01/11/2023,2711,3,UPI
+C1010,Vikram Nair,M,35,DELHI,2022-11-15,2937.5,1,Cash
+C1310,Arjun Patel,female,30,kolkata,2024-06-26,3210,1,Credit Card
+C1391,Priya Reddy,female,30,Hyderabad ,"April 06, 2022",2341.5,3,debit card
+C1166,Karthik Gupta,Male,57,Delhi ,"August 15, 2022",2540.5,3,credit card
+C1057,Vikram Singh,FEMALE,58,Hyderabad,29/11/2022,"$3,093",3,Credit Card
+C1037,Ravi Patel,Male,23,hyderabad,"June 14, 2023",2708.5,3,
+C1061,Ravi Patel,F,31,BENGALURU,06/03/2023,"$2,475",2,CASH
+C1168,Kavya Nair,,45,Chennai ,2023-04-22,500000,4,upi
+C1189,Arjun Iyer,Male,22,KOLKATA,21/02/2024,1852.5,2,Debit Card
+C1419,Aarav Menon,Female,45,Delhi ,"May 24, 2024",2181,3,UPI
+C1441,Meena Reddy,female,31,Bengaluru,08/06/2023,2102.5,5,upi
+C1073,Aarav Iyer,female,60,Delhi ,"August 09, 2023","$2,685",3,
+C1230,Pooja Reddy, Male,,Chennai,"January 15, 2023",2516.5,5,Credit Card
+C1241,Karthik Das,FEMALE,56,delhi,2023-12-26,2338,1,debit card
+C1386,Aarav Das,female,51,DELHI,2023-04-26,2329,1,Debit Card
+C1014,Vikram Patel,female,30,bengaluru,"July 24, 2022","$3,217",3,Debit Card
+C1102,Meena Iyer,Female ,60,Chennai ,"September 30, 2022",871.5,1,credit card
+C1186,Arjun Nair,,40,mumbai,09/10/2022,"$2,201",2,Credit Card
+C1080,Kavya Kumar,Female ,,Hyderabad,"April 18, 2022",3163.5,4,Debit Card
+C1164,Rahul Singh,female,45,Mumbai,"December 24, 2022","$3,195",2,credit card
+C1261,Sneha Gupta,Female ,39,delhi,2024-01-25,2510,1,upi
+C1388,Arjun Reddy, Male,,Bengaluru ,"May 01, 2023",2330.5,,CASH
+C1201,Divya Menon,Female,27,HYDERABAD,"May 23, 2022","$2,799",3,debit card
+C1381,Kavya Menon,M,31,,09/06/2023,4991.5,5,debit card
+C1453,Arjun Reddy,M,42,Bengaluru ,"October 14, 2023",$365,2,credit card
+C1402,Pooja Das,M,55,Delhi ,"January 21, 2022",2792.5,,CASH
+C1301,Pooja Reddy,Female,42,HYDERABAD,22/05/2022,2799,3,UPI
+C1471,Manoj Patel,F,65,Hyderabad,"April 25, 2024","$4,396",3,Credit Card
+C1126,Sneha Nair, Male,48,DELHI,23/05/2022,"$2,848",4,Credit Card
+C1189,Arjun Iyer,Male,22,KOLKATA,21/02/2024,1852.5,2,Debit Card
+C1137,Arjun Patel,MALE,50,delhi,"August 10, 2022",2619.5,2,Cash
+C1417,Lakshmi Das,Female,43,CHENNAI,"May 09, 2022",,2,Credit Card
+C1124,Suresh Sharma, Male,46,mumbai,08/05/2022,"$1,676",4,Cash
+C1490,Anjali Das,M,45,Hyderabad,2023-02-15,"$4,843",1,CASH
+C1321,Lakshmi Patel,M,,delhi,27/04/2024,"$1,350",4,Cash
+C1103,Suresh Menon,male,34,Mumbai ,"June 29, 2024","$1,958",1,Cash
+C1251,Kavya Gupta,Female,64,Hyderabad,2022-10-10,"$2,089",3,CASH
+C1112,Pooja Nair,male,52,CHENNAI,"July 09, 2023",2471,3,Credit Card
+C1438,Vikram Das,MALE,67,Bengaluru ,2023-09-26,2778,2,UPI
+C1482,Kavya Singh,M,20,HYDERABAD,"July 02, 2022",2749.5,4,Credit Card
+C1326,Sneha Gupta,F,23,kolkata,09/01/2023,2512,5,credit card
+C1395,Priya Patel,female,62,Kolkata,2022-04-13,3086.5,1,Credit Card
+C1364,Meena Kumar,female,61,bengaluru,07/11/2022,"$2,257",5,
+C1498,Vikram Nair,Female,32,delhi,"January 24, 2022","$1,755",,UPI
+C1397,Arjun Iyer,F,63,Mumbai ,2024-03-23,2466,,Credit Card
+C1233,Rahul Singh,FEMALE,63,DELHI,2023-05-06,"$4,310",2,credit card
+C1210,Manoj Kumar,F,35,Delhi ,"April 16, 2023",3622,,Credit Card
+C1304,Kavya Gupta,F,24,Bengaluru ,"July 17, 2023",2996.5,5,Credit Card
+C1161,Anjali Menon,Female,49,CHENNAI,18/12/2023,"$2,556",1,
+C1129,Rahul Singh,F,24,Mumbai ,30/05/2023,3420.5,5,CASH
+C1485,Karthik Patel, Male,59,Bengaluru,"March 11, 2023",2563.5,,Cash
+C1470,Pooja Patel, Male,61,Hyderabad ,2023-05-12,3520.5,5,credit card
+C1366,Manoj Das,MALE,23,Kolkata,"January 02, 2023",3632,1,credit card
+C1111,Pooja Iyer,M,25,mumbai,"December 08, 2023","$3,368",1,UPI
+C1087,Pooja Patel,Female ,22,Delhi ,25/06/2024,"$4,225",1,CASH
+C1370,Lakshmi Das, Male,20,Delhi,2022-07-24,"$2,965",4,credit card
+C1338,Anjali Sharma,FEMALE,29,Kolkata ,"November 30, 2022",2116.5,3,CASH
+C1153,Karthik Singh,Female ,48,Delhi,2022-09-09,"$1,782",4,UPI
+C1358,Vikram Patel,male,45,CHENNAI,2022-11-15,2550,5,credit card
+C1495,Divya Singh,Female,18,CHENNAI,"November 19, 2023",2018.5,3,Credit Card
+C1269,Vikram Sharma,Male,28,bengaluru,"April 26, 2023",1510.5,4,Credit Card
+C1343,Arjun Singh,female,61,DELHI,"April 07, 2022",2043.5,3,debit card
+C1260,Divya Reddy,M,38,Chennai,2024-01-23,"$2,513",4,Credit Card
+C1170,Ravi Iyer,,57,chennai,2023-05-09,2674.5,4,credit card
+C1040,Kavya Patel,FEMALE,42,Hyderabad,"February 05, 2023",2853,3,CASH
+C1051,Suresh Sharma,MALE,62,Delhi,14/01/2022,2415.5,,debit card
+C1393,Aarav Kumar,FEMALE,54,,2022-06-11,"$3,852",,upi
+C1101,Meena Kumar,Female,56,mumbai,2023-12-02,2056,1,UPI
+C1043,Priya Nair,MALE,47,HYDERABAD,2022-06-15,"$2,022",1,Debit Card
+C1058,Aarav Reddy,Female,69,KOLKATA,27/07/2023,2491,3,UPI
+C1304,Kavya Gupta,F,24,Bengaluru ,"July 17, 2023",2996.5,5,Credit Card
+C1121,Priya Kumar,Male,18,Chennai,28/03/2024,2469.5,5,upi
+C1407,Suresh Gupta, Male,26,Delhi,2022-12-15,2183,1,Debit Card
+C1446,Vikram Menon,Female ,26,Chennai ,2023-02-02,3382,4,credit card
+C1066,Priya Singh,Female ,68,bengaluru,2023-11-24,"$1,789",,CASH
+C1433,Lakshmi Gupta,female,67,Delhi,"April 21, 2023",,5,Debit Card
+C1473,Kavya Reddy,M,35,bengaluru,22/01/2022,,3,Cash
+C1248,Priya Nair,MALE,59,Hyderabad ,04/04/2022,"$3,044",2,CASH
+C1134,Anjali Singh,F,,Mumbai ,"May 03, 2022",2921,1,CASH
+C1190,Aarav Menon,Female,58,delhi,"January 29, 2024","$1,875",3,UPI
+C1493,Anjali Nair,MALE,51,Hyderabad ,2022-10-10,3192.5,,Debit Card
+C1342,Rahul Gupta,male,60,bengaluru,2024-06-07,"$1,825",3,Cash
+C1015,Meena Iyer, Male,,Bengaluru,2023-10-30,2288,3,debit card
+C1127,Ravi Reddy,F,48,DELHI,2022-08-04,1462.5,1,Debit Card
+C1384,Rahul Nair,MALE,50,Chennai ,06/01/2024,3260.5,1,UPI
+C1204,Manoj Sharma,F,65,Chennai,24/08/2023,1831.5,4,CASH
+C1403,Vikram Reddy,MALE,30,delhi,2022-04-04,3588.5,4,UPI
+C1067,Suresh Nair,F,,CHENNAI,2023-10-10,"$2,617",4,Debit Card
+C1107,Pooja Iyer,Female ,48,mumbai,2023-05-27,2746.5,4,credit card
+C1157,Sneha Kumar, Male,63,Delhi,"January 03, 2023",3320,2,
+C1202,Meena Singh,Female ,53,Chennai ,24/12/2022,1771,5,UPI
+C1155,Ravi Kumar,female,,Delhi,13/04/2023,,4,credit card
+C1359,Sneha Singh,MALE,56,Bengaluru,2023-09-14,2947,2,credit card
+C1211,Suresh Singh,FEMALE,42,Mumbai ,02/07/2023,5000,3,upi
+C1489,Divya Singh,female,66,delhi,2023-05-10,3237,4,upi
+C1116,Aarav Das,,59,Kolkata,2023-09-09,1234.5,4,CASH
+C1377,Vikram Patel,FEMALE,64,Kolkata ,2022-02-04,2735,4,Credit Card
+C1185,Divya Kumar,MALE,45,Mumbai ,2024-06-17,2415.5,3,credit card
+C1254,Karthik Iyer,F,,Chennai,22/02/2022,2109,,Cash
+C1288,Manoj Singh,male,42,delhi,"August 12, 2023","$3,348",3,Debit Card
+C1132,Kavya Singh,FEMALE,22,Mumbai,25/04/2023,2079,5,
+C1360,Rahul Menon,Male,56,BENGALURU,05/08/2023,"$2,830",4,Cash
+C1333,Vikram Gupta, Male,,Delhi ,,"$3,374",3,Credit Card
+C1130,Suresh Reddy,Female,47,Mumbai ,01/02/2023,"$3,199",5,Credit Card
+C1244,Suresh Kumar, Male,28,bengaluru,"February 08, 2023","$1,768",1,credit card
+C1487,Rahul Iyer,Male,29,mumbai,"March 28, 2022",1626.5,2,UPI
+C1426,Kavya Iyer,F,36,Mumbai,06/04/2022,,2,Credit Card
+C1466,Karthik Kumar,F,37,mumbai,"October 03, 2023","$2,247",1,CASH
+C1209,Karthik Singh,Female ,,delhi,2022-03-30,,1,CASH
+C1218,Anjali Menon, Male,39,BENGALURU,25/09/2022,"$1,405",2,
+C1262,Divya Nair,Female,,mumbai,2022-09-23,2412.5,1,Credit Card
+C1227,Anjali Singh,Female ,47,hyderabad,"January 16, 2024",824,1,UPI
+C1486,Meena Patel,male,,Bengaluru ,2022-04-24,"$3,014",3,
+C1175,Vikram Sharma,MALE,69,Bengaluru ,,2588,2,Credit Card
+C1409,Ravi Menon,,66,MUMBAI,"July 25, 2023",4779,3,Cash
+C1431,Priya Das,male,43,KOLKATA,14/08/2022,1052,3,credit card
+C1083,Divya Reddy,female,39,Delhi ,2023-11-14,"$1,606",5,debit card
+C1118,Ravi Patel,FEMALE,24,delhi,"November 28, 2022","$2,265",2,credit card
+C1357,Manoj Das,male,48,bengaluru,2023-10-23,3732.5,1,Debit Card
+C1481,Lakshmi Iyer,Male,50,Kolkata,22/08/2023,1615,1,upi
+C1449,Priya Kumar,male,34,Hyderabad,"October 04, 2022","$1,721",4,Credit Card
+C1067,Suresh Nair,F,,CHENNAI,2023-10-10,"$2,617",4,Debit Card
+C1144,Vikram Patel,MALE,24,kolkata,2022-06-08,3889,5,credit card
+C1340,Pooja Reddy,female,40,Mumbai,2023-10-09,3335,,Credit Card
+C1059,Sneha Reddy,MALE,62,BENGALURU,"January 22, 2022",3931,5,credit card
+C1266,Rahul Iyer,Male,44,Kolkata,"February 25, 2022",1808.5,3,upi
+C1105,Karthik Das,male,64,Hyderabad ,2024-05-24,1198.5,5,upi
+C1197,Pooja Gupta,Female ,25,CHENNAI,"November 03, 2022",1738,3,CASH
+C1055,Karthik Das,Female ,26,,"May 07, 2023",1362.5,4,Cash
+C1499,Kavya Singh, Male,32,CHENNAI,29/10/2023,2131.5,1,Cash
+C1290,Priya Gupta,M,48,chennai,"March 14, 2024",1942,3,upi
+C1056,Vikram Patel,Female,64,Kolkata ,"February 23, 2022",4099,4,debit card
+C1399,Divya Patel,M,35,hyderabad,2022-01-10,1433,2,Credit Card
+C1442,Lakshmi Das,Female ,63,Chennai,28/05/2022,2335.5,1,credit card
+C1088,Pooja Reddy,F,62,mumbai,2023-07-14,1813.5,3,Credit Card
+C1294,Lakshmi Gupta,Female ,42,kolkata,"August 16, 2023",3549,2,Credit Card
+C1024,Ravi Das, Male,49,HYDERABAD,"June 04, 2022","$2,940",2,UPI
+C1114,Vikram Reddy,male,21,Delhi ,"November 04, 2023","$2,324",3,debit card
+C1139,Priya Sharma,female,32,CHENNAI,"June 23, 2024",2585,5,Cash
+C1437,Pooja Singh,F,46,CHENNAI,20/07/2023,1006,4,credit card
+C1031,Divya Menon,male,18,,2022-12-15,180000,4,UPI
+C1376,Priya Menon,Female ,30,BENGALURU,2024-05-25,"$1,103",3,Cash
+C1159,Kavya Das,MALE,31,Kolkata ,2022-08-22,"$2,940",2,
+C1177,Kavya Menon,,39,delhi,07/06/2024,"$2,160",1,upi
+C1194,Manoj Reddy,female,26,Kolkata ,"September 21, 2022","$2,615",3,Cash
+C1272,Lakshmi Sharma,Female ,36,hyderabad,03/02/2022,3021.5,4,upi
+C1237,Ravi Das,male,23,,2022-09-29,"$1,601",3,credit card
+C1317,Rahul Kumar,female,31,Mumbai,25/05/2024,3068,5,credit card
+C1435,Meena Iyer,male,26,Delhi ,2022-02-11,735.5,,
+C1491,Vikram Kumar,Female,40,Hyderabad ,"September 04, 2023",2162.5,1,Credit Card
+C1203,Arjun Reddy,FEMALE,28,CHENNAI,20/11/2022,3110.5,3,UPI
+C1128,Ravi Reddy,female,38,HYDERABAD,2022-06-07,"$2,643",5,Cash
+C1097,Kavya Sharma,FEMALE,55,Bengaluru ,,3543,4,credit card
+C1123,Suresh Patel,M,18,Bengaluru,2023-12-01,560,2,Credit Card
+C1052,Suresh Das,female,45,KOLKATA,2023-10-01,1500.5,4,credit card
+C1369,Pooja Gupta,F,58,chennai,"September 01, 2023",355.5,1,CASH
+C1302,Lakshmi Singh,F,41,Hyderabad ,2024-04-22,2722,4,Debit Card
+C1281,Meena Reddy,FEMALE,35,hyderabad,"January 19, 2023",2465.5,3,credit card
+C1098,Divya Reddy,Male,61,Delhi ,"July 25, 2022",5000,4,Debit Card
+C1356,Pooja Das,MALE,37,KOLKATA,2024-01-06,2751.5,4,credit card
+C1196,Divya Singh,FEMALE,42,Bengaluru,2023-12-27,3158.5,5,CASH
+C1323,Meena Singh, Male,,Bengaluru ,08/08/2023,,5,debit card
+C1330,Rahul Das,Female,36,Chennai ,23/05/2023,2827,4,upi
+C1243,Divya Singh,Female,19,Delhi,"November 07, 2022",2306,1,upi
+C1273,Arjun Singh,F,38,HYDERABAD,"January 08, 2023",4467.5,1,CASH
+C1146,Kavya Nair,female,35,DELHI,2022-08-05,$957,3,credit card
+C1411,Rahul Kumar,female,64,Mumbai ,2023-05-15,3507.5,2,credit card
+C1389,Karthik Gupta,Female ,41,Chennai,16/06/2024,3231.5,5,CASH
+C1353,Aarav Singh,Female ,26,hyderabad,"May 23, 2022",,3,Credit Card
+C1443,Aarav Reddy,Female,19,Kolkata,2022-03-17,1920,4,upi
+C1268,Meena Reddy,Female ,21,delhi,2022-01-28,1785,,
+C1238,Lakshmi Sharma,M,18,BENGALURU,,2533,,Cash
+C1497,Vikram Kumar,FEMALE,69,HYDERABAD,11/04/2023,2987.5,1,UPI
+C1108,Priya Sharma,Female ,30,Chennai ,05/01/2022,2842,3,credit card
+C1298,Anjali Das,female,42,BENGALURU,06/11/2022,$357,3,Debit Card
+C1003,Priya Kumar, Male,34,Chennai,30/06/2023,"$2,242",4,
+C1313,Divya Nair, Male,43,Kolkata,2023-12-04,838.5,1,CASH
+C1320,Ravi Menon,male,34,delhi,"October 20, 2023",$200,2,Debit Card
+C1082,Arjun Gupta,Female ,44,Kolkata ,27/04/2022,"$3,397",2,credit card
+C1279,Suresh Gupta, Male,53,MUMBAI,02/06/2022,"$1,669",4,Debit Card
+C1053,Suresh Kumar,Female ,50,Hyderabad,23/02/2024,"$3,570",4,CASH
+C1280,Vikram Sharma,FEMALE,20,bengaluru,,1560,3,UPI
+C1084,Divya Sharma,M,51,Kolkata ,20/01/2024,2765,1,upi
+C1476,Anjali Patel,Female,66,kolkata,26/10/2023,3425.5,1,
+C1179,Priya Das,Male,44,Bengaluru,20/06/2022,1781.5,,UPI
+C1138,Meena Das,FEMALE,27,Delhi,2022-03-07,3237.5,5,Credit Card
+C1192,Aarav Reddy,male,52,DELHI ,2023-12-29,3343,2,Credit Card
+C1469,Meena Singh,Male,25,Kolkata,21/10/2023,2591.5,3,UPI
+C1240,Karthik Gupta,female,40,Bengaluru ,2023-12-29,829.5,3,CASH
+C1074,Lakshmi Sharma,Female,25,Kolkata ,2024-06-20,2070,3,credit card
+C1090,Kavya Reddy,,56,Hyderabad,2022-07-23,1605,4,Cash
+C1448,Vikram Sharma,FEMALE,18,,2023-05-01,1872,4,UPI
+C1452,Meena Das,Male,21,Bengaluru ,"March 06, 2024","$2,181",4,Credit Card
+C1349,Aarav Sharma,female,26,Mumbai,"September 21, 2022","$2,832",5,credit card
+C1023,Meena Gupta, Male,25,CHENNAI,"October 25, 2023",3918,,upi
+C1140,Karthik Patel, Male,55,hyderabad,"March 21, 2022",3206,3,Debit Card
+C1154,Divya Reddy,MALE,26,,"January 22, 2022",2690.5,5,debit card
+C1305,Lakshmi Patel,F,20,Kolkata ,"May 25, 2023",,,debit card
+C1191,Kavya Iyer,M,64,kolkata,"May 25, 2024",1652,4,CASH
+C1429,Ravi Gupta,FEMALE,67,hyderabad,24/10/2022,"$3,116",5,CASH
+C1018,Lakshmi Gupta,Male,,Bengaluru,,4027.5,1,Cash
+C1322,Suresh Nair,female,33,Chennai,23/05/2024,4198,4,UPI
+C1050,Lakshmi Reddy,female,,,2022-11-29,3510,2,credit card
+C1038,Divya Iyer,,54,chennai,"April 10, 2022",3369.5,1,Credit Card
+C1193,Priya Gupta,FEMALE,38,Kolkata ,"December 07, 2023",2172,5,CASH
+C1314,Vikram Nair,Female ,63,Bengaluru,"February 10, 2024","$2,090",5,credit card
+C1188,Pooja Das,female,66,Kolkata,06/04/2023,,3,CASH
+C1424,Lakshmi Kumar,M,36,delhi,2023-11-06,2422.5,1,Cash
+C1243,Divya Singh,Female,19,DELHI,"November 07, 2022",2306,1,upi
+C1354,Meena Patel,M,23,Hyderabad ,"March 25, 2023","$2,735",4,debit card
+C1214,Aarav Das,Male,51,hyderabad,2023-12-12,1945,5,credit card
+C1005,Vikram Menon,Female ,30,chennai,03/12/2022,,5,debit card
+C1075,Lakshmi Iyer,male,34,delhi,2023-10-12,3677.5,4,upi
+C1142,Meena Menon,Female ,41,,13/01/2023,,1,credit card
+C1047,Manoj Iyer,F,62,,"April 08, 2024",2891.5,4,UPI
+C1046,Lakshmi Nair,M,,Hyderabad,2023-10-18,"$1,901",1,UPI
+C1070,Kavya Iyer,F,22,Hyderabad ,25/03/2023,1175,5,upi
+C1131,Karthik Menon,F,64,MUMBAI,"November 07, 2023","$2,414",5,Debit Card
+C1079,Vikram Das, Male,150,hyderabad,"September 01, 2023",2602,4,debit card
+C1225,Kavya Menon,Female ,58,Kolkata ,2023-03-09,4409.5,,UPI
+C1030,Manoj Das,Female,22,KOLKATA,2022-08-15,2239,2,credit card
+C1011,Rahul Menon,FEMALE,29,BENGALURU,,2715,1,UPI
+C1390,Manoj Kumar,MALE,27,Delhi ,2022-02-21,"$1,627",4,Cash
+C1150,Divya Gupta,MALE,27,Delhi,2023-08-03,"$2,039",4,Debit Card
+C1229,Lakshmi Reddy,M,23,Chennai,06/02/2024,934.5,2,upi
+C1494,Sneha Das,Female,57,kolkata,14/01/2023,3237.5,,
+C1291,Priya Sharma, Male,63,DELHI,2022-07-08,"$1,076",2,credit card
+C1115,Meena Gupta,Female,26,Bengaluru,2024-02-06,2192,2,upi
+C1025,Suresh Reddy,Male,20,delhi,2024-02-01,"$2,654",4,CASH
+C1406,Ravi Iyer,MALE,33,Delhi ,07/09/2023,1602,5,debit card
+C1195,Pooja Reddy,F,53,Chennai,19/08/2022,"$2,443",4,UPI
+C1224,Vikram Iyer,Female,45,Hyderabad,06/07/2023,,5,debit card
+C1457,Anjali Patel,Female,45,chennai,2023-12-21,$967,3,UPI
+C1459,Karthik Kumar,female,27,kolkata,25/02/2022,3499.5,1,UPI
+C1065,Anjali Singh,MALE,41,Hyderabad ,23/11/2022,"$2,513",1,debit card
+C1286,Karthik Sharma,Female ,28,hyderabad,2023-09-20,1775,2,UPI
+C1045,Arjun Gupta,male,,kolkata,09/11/2022,"$2,093",1,Credit Card
+C1468,Rahul Reddy,FEMALE,61,HYDERABAD,23/04/2023,2108,5,Debit Card
+C1334,Manoj Reddy,female,39,Mumbai ,2023-01-24,1078,2,credit card
+C1169,Sneha Menon,Female ,55,Mumbai,"February 21, 2024",2475,2,debit card
+C1296,Sneha Menon,M,68,Bengaluru,16/06/2024,"$2,424",3,
+C1439,Vikram Kumar,Female ,28,Kolkata ,2022-06-12,"$1,701",4,CASH
+C1392,Meena Singh,Female ,63,Kolkata,16/06/2024,1877,1,Debit Card
+C1069,Divya Patel,Male,69,bengaluru,03/03/2023,,5,upi
+C1093,Rahul Nair,MALE,,delhi,29/11/2023,2592.5,2,upi
+C1068,Anjali Sharma,MALE,,Bengaluru,13/06/2023,2437.5,2,upi
+C1021,Pooja Nair,Male,0,HYDERABAD,26/10/2022,796,5,credit card
+C1077,Arjun Kumar,male,59,hyderabad,"March 04, 2022",3094,2,CASH
+C1462,Sneha Menon,Male,25,Chennai,,1931.5,4,CASH
+C1319,Suresh Menon,MALE,33,Mumbai ,17/03/2022,"$2,614",1,Credit Card
+C1236,Arjun Patel,Male,44,Chennai,"November 01, 2023",999999,1,UPI
+C1396,Pooja Gupta,,47,HYDERABAD,21/08/2022,3059,3,credit card
+C1125,Rahul Patel, Male,69,BENGALURU,"November 05, 2022","$2,867",4,debit card
+C1228,Rahul Kumar,male,41,Kolkata ,2023-11-15,"$1,598",3,Debit Card
+C1306,Suresh Nair,M,,DELHI,2023-07-10,1794.5,3,debit card
+C1042,Ravi Das,Female,22,,06/11/2022,"$2,418",3,upi
+C1004,Sneha Sharma,male,49,HYDERABAD,"July 28, 2023",,4,UPI
+C1339,Vikram Menon,Female,46,bengaluru,"May 06, 2023",3548.5,2,Credit Card
+C1064,Anjali Kumar,FEMALE,,mumbai,"April 05, 2023",,4,credit card
+C1362,Suresh Reddy,MALE,62,,"January 09, 2022",2864,1,UPI
+C1109,Meena Menon,Male,24,Delhi,17/06/2024,"$2,222",1,debit card
+C1255,Kavya Das,Male,34,Delhi ,03/06/2024,"$3,211",1,Debit Card
+C1328,Suresh Kumar,F,49,mumbai,"April 14, 2023","$2,749",1,Cash
+C1205,Rahul Iyer,Female ,62,Bengaluru,"March 06, 2022",2031.5,3,UPI
+C1147,Vikram Singh,FEMALE,52,Hyderabad ,,,3,CASH
+C1006,Pooja Das, Male,65,,"February 11, 2022",1924.5,4,upi
+C1287,Aarav Nair,M,23,hyderabad,"May 18, 2024",1246.5,1,UPI
+C1284,Ravi Singh,MALE,55,Chennai ,2023-11-20,2226,3,credit card
+C1332,Anjali Kumar,Female,,DELHI,13/04/2023,4550,1,UPI
+C1303,Divya Singh, Male,31,bengaluru,"October 26, 2022",3476.5,4,debit card
+C1259,Meena Singh, Male,48,Mumbai ,"September 10, 2023",,1,Debit Card
+C1282,Manoj Iyer,MALE,19,chennai,2023-12-13,2419,1,UPI
+C1122,Ravi Sharma,M,66,Hyderabad ,"October 27, 2023","$2,548",,UPI
+C1078,Rahul Singh,,,CHENNAI,"December 03, 2023",,3,CASH
+C1434,Meena Sharma,MALE,,Kolkata,"July 21, 2022",2460.5,1,debit card
+C1408,Aarav Reddy,Male,19,Hyderabad ,"February 16, 2023",2932.5,4,debit card
+C1151,Aarav Gupta,female,18,Bengaluru ,2023-07-02,3761,4,Debit Card
+C1361,Lakshmi Reddy,Male,33,mumbai,"November 15, 2023","$2,241",1,UPI
+C1163,Sneha Sharma,female,46,,2022-05-27,2694.5,4,Debit Card
+C1371,Ravi Iyer,MALE,28,Bengaluru ,05/05/2024,502.5,2,CASH
+C1265,Anjali Reddy,Male,66,Kolkata ,2022-12-13,2583.5,5,credit card
+C1410,Aarav Kumar,Male,21,Bengaluru ,2022-04-25,3832,1,CASH
+C1355,Ravi Singh,Female,62,Mumbai,"November 24, 2022",3244,,CASH
+C1373,Vikram Nair,Female,66,Delhi ,"February 14, 2023",2653,3,upi
+C1278,Pooja Gupta,Male,34,Hyderabad ,,3925,5,credit card
+C1143,Rahul Singh,,48,Kolkata ,2022-04-30,873,2,credit card
+C1325,Meena Kumar,male,64,Kolkata ,2022-04-20,"$3,612",,CASH
+C1329,Priya Iyer,MALE,69,Hyderabad,02/11/2022,"$2,913",4,debit card
+C1199,Karthik Nair,F,68,DELHI,"January 08, 2022","$2,702",,credit card
+C1041,Rahul Gupta, Male,30,DELHI,2022-09-10,"$2,773",1,upi
+C1249,Manoj Patel,Female ,55,Mumbai ,23/04/2022,"$250,000",2,Credit Card
+C1483,Anjali Nair,male,57,Delhi,2023-12-17,3396,5,debit card
+C1425,Kavya Gupta, Male,24,delhi,2023-10-31,2254.5,4,Debit Card
+C1231,Pooja Patel,FEMALE,65,CHENNAI,2024-03-01,"$2,390",1,credit card
+C1245,Manoj Gupta,Female ,68,chennai,09/04/2022,"$2,014",1,debit card
+C1415,Sneha Iyer,FEMALE,44,Kolkata ,2024-03-28,"$1,509",2,UPI
+C1367,Sneha Kumar,Female,57,Chennai,2022-10-21,3526.5,5,Cash
+C1345,Kavya Das,Female ,50,HYDERABAD,01/01/2023,2059.5,2,UPI
+C1263,Manoj Reddy, Male,49,Chennai ,2022-05-02,1916.5,1,UPI
+C1029,Pooja Kumar,MALE,65,chennai,2022-12-21,"$1,793",1,Cash
+C1238,Lakshmi Sharma,M,18,Bengaluru,,2533,,Cash
+C1250,Priya Kumar,M,66,Hyderabad,25/02/2022,2235.5,,UPI
+C1162,Kavya Iyer,,27,Hyderabad ,"January 30, 2023",2597.5,1,upi
+C1149,Karthik Sharma, Male,,Delhi ,"May 06, 2023",2248,5,Debit Card
+C1416,Meena Reddy,F,32,DELHI,07/01/2024,120000,5,Cash
+C1412,Anjali Sharma,M,18,Bengaluru ,"June 26, 2023",,5,Debit Card
+C1094,Sneha Nair,MALE,54,,"February 24, 2022",1489.5,4,upi
+C1117,Meena Das,female,44,BENGALURU ,06/06/2023,720,3,credit card
+C1221,Rahul Patel,female,56,Mumbai,2023-02-19,2933.5,1,UPI
+C1085,Priya Sharma, Male,,MUMBAI,"July 27, 2023","$3,330",3,Credit Card
+C1187,Manoj Sharma,female,39,Hyderabad ,05/09/2023,"$4,934",5,debit card
+C1089,Manoj Singh,male,19,bengaluru,2022-07-16,1259.5,3,Debit Card
+C1460,Lakshmi Singh,FEMALE,61,Delhi ,04/05/2024,3721,2,CASH
+C1034,Priya Patel,Male,60,,2022-05-16,1276.5,,upi
+C1217,Arjun Reddy,,37,CHENNAI,03/08/2022,2230.5,3,
+C1072,Kavya Gupta,FEMALE,56,chennai,27/11/2023,200.5,1,credit card
+C1305,Lakshmi Patel,F,20,Kolkata ,"May 25, 2023",,,debit card
+C1220,Kavya Nair,F,22,Chennai,2024-05-13,2547.5,2,debit card
+C1047,Manoj Iyer,F,62,,"April 08, 2024",2891.5,4,UPI
+C1119,Karthik Kumar,Female,69,Chennai ,2024-03-15,"$2,551",3,CASH
+C1110,Rahul Patel,F,58,Kolkata,2023-09-30,2344.5,3,UPI
+C1012,Suresh Kumar,M,56,mumbai,07/12/2022,2420,3,debit card
+C1198,Aarav Reddy, Male,,kolkata,"February 18, 2023",1532.5,1,upi
+C1213,Lakshmi Gupta, Male,56,mumbai,"March 14, 2023","$1,835",1,CASH
+C1484,Manoj Sharma,Female,,HYDERABAD,22/06/2023,,4,Cash
+C1234,Rahul Menon,F,62,Mumbai,"April 24, 2023",2994.5,1,UPI
+C1461,Meena Reddy,MALE,69,MUMBAI,15/03/2023,"$1,830",4,UPI
+C1385,Ravi Menon,M,27,Bengaluru,2023-01-22,"$3,832",4,debit card
+C1430,Kavya Menon,Female,22,Delhi ,11/05/2023,"$1,947",5,credit card
+C1096,Anjali Nair, Male,-5,Delhi,2023-09-04,1398,3,credit card
+C1347,Priya Iyer,FEMALE,46,kolkata,27/12/2022,200,3,upi
+C1297,Divya Gupta,F,27,Delhi,2022-08-15,"$3,108",1,Credit Card
+C1063,Priya Das,FEMALE,65,DELHI,"January 29, 2024","$3,024",5,upi
+C1222,Vikram Kumar,Female ,51,Bengaluru ,"April 16, 2024","$2,957",4,CASH
+C1095,Ravi Kumar,Male,26,chennai,"January 03, 2022",3190,2,Cash
+C1013,Arjun Gupta,MALE,35,Bengaluru ,"April 14, 2022",2113.5,5,CASH
+C1327,Vikram Singh,Male,69,KOLKATA,02/09/2023,"$3,494",1,CASH
+C1017,Manoj Sharma,Female,20,Kolkata ,"April 01, 2022",,4,Credit Card
+C1418,Suresh Reddy, Male,41,Kolkata ,28/06/2022,"$3,934",1,Debit Card
+C1246,Suresh Kumar, Male,69,KOLKATA,"December 05, 2022",,2,Cash
+C1428,Sneha Sharma,M,27,Bengaluru ,2022-11-24,2035.5,,UPI
+C1374,Divya Reddy, Male,39,Chennai ,"April 17, 2024",3400.5,1,UPI
+C1207,Aarav Kumar,FEMALE,65,chennai,29/06/2023,,2,CASH
+C1090,Kavya Reddy,,56,Hyderabad,2022-07-23,1605,4,Cash
+C1307,Ravi Kumar,M,43,MUMBAI,16/11/2023,"$2,624",3,credit card
+C1475,Priya Nair,MALE,20,MUMBAI,2022-12-10,1130,4,UPI
+C1344,Meena Das,male,56,Bengaluru ,2024-05-30,"$2,224",3,Debit Card
+C1365,Pooja Patel,Male,39,KOLKATA,"October 20, 2023","$2,878",2,Credit Card
+C1382,Divya Das,MALE,27,DELHI,11/01/2023,3251.5,5,Cash
+C1142,Meena Menon,Female ,41,,13/01/2023,,1,credit card
+C1039,Anjali Kumar, Male,999,Delhi,07/07/2022,2579.5,2,Cash
+C1086,Suresh Das, Male,60,Kolkata ,,3094,4,
+C1181,Sneha Gupta,Female ,18,Kolkata,"February 12, 2022",2724.5,2,credit card
+C1378,Pooja Nair,female,55,KOLKATA,04/08/2023,2470.5,1,Cash
+C1145,Suresh Iyer,Female,,chennai,03/01/2023,2731.5,3,Credit Card
+C1158,Pooja Das,MALE,61,mumbai,30/07/2023,2679,3,CASH
+C1454,Divya Sharma,female,68,mumbai,"June 28, 2022",2018.5,3,upi
+C1404,Arjun Menon,male,35,Hyderabad,18/04/2023,3914,4,credit card
+C1496,Sneha Patel,female,46,Delhi ,2022-05-08,"$2,137",3,Debit Card
+C1387,Lakshmi Menon,MALE,39,,2023-01-27,$651,1,debit card
+C1200,Kavya Das, Male,31,MUMBAI,"January 12, 2024",3041,1,Credit Card
+C1292,Arjun Menon,Female,35,CHENNAI,2023-11-17,1830.5,4,upi
+C1348,Pooja Singh,FEMALE,45,mumbai,08/10/2022,2109,4,Debit Card
+C1071,Karthik Patel,M,36,KOLKATA,16/02/2023,"$3,009",5,CASH
+C1420,Karthik Kumar,Female ,38,CHENNAI,04/03/2024,$305,5,Credit Card
+C1472,Rahul Reddy,Female,53,Hyderabad,"April 29, 2022","$1,981",1,debit card
+C1401,Vikram Menon,M,45,Kolkata,2024-01-04,"$2,635",5,Credit Card
+C1432,Lakshmi Kumar,,61,Mumbai,"July 30, 2023",3102,3,Debit Card
+C1434,Meena Sharma,MALE,,Kolkata,"July 21, 2022",2460.5,1,debit card
+C1168,Kavya Nair,,45,Chennai ,2023-04-22,500000,4,upi
+C1351,Rahul Reddy,MALE,31,Delhi ,"August 16, 2022",4242,4,Credit Card
+C1427,Karthik Gupta,Female ,24,,"March 16, 2023","$1,120",1,Debit Card
+C1133,Meena Nair,FEMALE,63,HYDERABAD,"November 04, 2023","$1,934",4,debit card
+C1060,Meena Kumar,FEMALE,33,Hyderabad ,"July 23, 2023",2643.5,3,Cash
+C1456,Arjun Menon,Female ,45,Chennai,24/06/2022,3918,5,credit card
+C1026,Divya Patel,Male,34,Chennai ,16/11/2023,1996.5,2,Cash
+C1100,Divya Menon,Female,33,Chennai,"April 19, 2024",3025.5,5,Cash
+C1019,Karthik Kumar,male,41,kolkata,2022-09-15,"$1,294",5,UPI
+C1146,Kavya Nair,female,35,DELHI,2022-08-05,$957,3,credit card
+C1322,Suresh Nair,female,33,Chennai,23/05/2024,4198,4,UPI
+C1264,Manoj Menon,M,47,,2022-06-20,1163.5,5,Cash
+C1276,Lakshmi Nair,F,35,Delhi,,1530.5,3,Credit Card
+C1008,Vikram Reddy,FEMALE,62,CHENNAI,2023-05-01,2287,3,upi
+C1363,Pooja Sharma,M,37,Mumbai,10/04/2022,4511.5,5,credit card
+C1309,Aarav Reddy, Male,67,Bengaluru ,2023-02-01,2930,4,CASH
+C1283,Sneha Iyer, Male,67,HYDERABAD,2023-01-20,1688.5,2,Credit Card
+C1066,Priya Singh,Female ,68,bengaluru,2023-11-24,"$1,789",,CASH
+C1092,Meena Patel,,37,bengaluru,"July 28, 2023","$2,948",2,Debit Card
+C1252,Karthik Patel,Male,50,Mumbai,"January 16, 2022",,2,Cash
+C1032,Arjun Nair,FEMALE,66,BENGALURU,07/10/2023,"$1,810",,upi
+C1135,Karthik Sharma,Male,45,delhi,31/05/2022,2676.5,3,UPI
+C1022,Priya Menon, Male,27,Delhi ,"June 22, 2022","$2,696",2,upi
+C1062,Lakshmi Singh,male,30,hyderabad,"February 06, 2023",1906,3,debit card
+C1148,Lakshmi Patel,F,68,delhi,"July 12, 2022",3195.5,2,UPI
+C1215,Priya Das,male,63,MUMBAI,"August 16, 2022",1734,3,credit card
+C1450,Aarav Sharma,M,65,Bengaluru ,"April 18, 2023",,1,Cash
+C1463,Vikram Nair,Male,60,bengaluru,2023-04-03,3055,4,debit card
+C1257,Kavya Reddy,,49,Mumbai ,"August 28, 2022",3663,5,Credit Card
+C1052,Suresh Das,female,45,kolkata,2023-10-01,1500.5,4,credit card
+C1451,Sneha Gupta,Male,49,,2023-04-09,2762,1,credit card
+C1173,Kavya Menon,male,57,Delhi ,2023-07-03,2880.5,3,Credit Card
+C1035,Suresh Reddy,FEMALE,19,DELHI,21/01/2023,2852.5,,UPI
+C1178,Rahul Gupta,M,66,Chennai,"February 21, 2022",2792.5,1,Cash
+C1167,Meena Gupta,MALE,53,BENGALURU,2022-03-08,"$1,772",3,Debit Card
+C1226,Meena Sharma,male,67,mumbai,17/02/2023,"$2,711",1,Debit Card
+C1120,Rahul Singh,Male,31,DELHI,2022-07-10,1342,1,
+C1464,Arjun Singh, Male,60,DELHI,"August 27, 2023",406,5,debit card
+C1275,Suresh Nair,,24,bengaluru,05/02/2023,2937.5,5,
+C1044,Suresh Gupta,FEMALE,29,Delhi,30/07/2022,"$4,493",4,upi
+C1300,Anjali Das,FEMALE,,Kolkata,10/02/2023,1436.5,2,upi
+C1324,Kavya Gupta, Male,58,kolkata,"June 28, 2024",$714,3,CASH
+C1076,Manoj Iyer,FEMALE,46,KOLKATA,"June 29, 2022","$2,056",5,UPI
+C1208,Kavya Reddy,M,30,bengaluru,"July 15, 2023",3070,3,Cash
+C1368,Pooja Nair,,19,Bengaluru,12/12/2022,2511,5,upi
+C1394,Vikram Sharma,M,24,Mumbai ,2024-06-08,"$3,175",,Credit Card
+C1212,Arjun Reddy,Female,63,,"July 10, 2023",962,5,upi
+C1267,Anjali Reddy,MALE,,Hyderabad ,2022-03-21,"$2,577",4,debit card
+C1311,Rahul Patel,MALE,,Mumbai ,29/10/2022,"$3,048",3,Cash
+C1216,Lakshmi Reddy,female,51,mumbai,09/07/2022,"$1,530",4,Debit Card
+C1478,Arjun Kumar,M,20,mumbai,"April 20, 2023",2592.5,5,Cash
+C1009,Lakshmi Patel,female,53,hyderabad,"June 29, 2023",1839,2,CASH
+C1444,Aarav Iyer,male,37,Mumbai,"May 08, 2022",3030.5,5,credit card
+C1465,Vikram Kumar,male,56,DELHI,2023-10-08,825.5,5,Cash
+C1285,Kavya Patel,Male,30,,"December 30, 2023","$3,606",5,Cash
+C1295,Suresh Menon,female,28,mumbai,2022-04-12,"$1,567",5,
+C1104,Karthik Das,MALE,24,Delhi,2023-01-18,"$1,516",2,Debit Card
+C1312,Anjali Iyer,FEMALE,53,KOLKATA,"January 29, 2024","$2,307",2,Credit Card
+C1477,Suresh Kumar,MALE,35,Delhi ,"June 25, 2023",1584,,Debit Card
+C1277,Kavya Singh,FEMALE,,Kolkata,13/01/2023,1342.5,2,CASH
+C1091,Meena Kumar,Female,36,BENGALURU,2023-11-12,3094,1,Cash
+C1182,Priya Singh,F,19,Hyderabad,"May 27, 2022","$3,262",4,debit card
+C1315,Pooja Nair,M,,KOLKATA,27/02/2023,2875.5,2,Credit Card
+C1340,Pooja Reddy,female,40,Mumbai,2023-10-09,3335,,Credit Card
+C1172,Manoj Iyer,MALE,31,bengaluru,"May 05, 2023",2029.5,2,debit card
+C1232,Aarav Menon,Female ,54,Chennai,"November 24, 2022",2078,5,CASH
+C1346,Manoj Menon, Male,38,kolkata,2022-06-27,1699,5,Debit Card
+C1036,Meena Reddy,Female ,25,chennai,"August 07, 2022",2991,3,Debit Card
+C1156,Priya Iyer,male,62,Bengaluru,2024-04-27,2947,3,upi
+C1002,Arjun Gupta,female,250,Hyderabad,05/10/2023,1418.5,3,UPI
+C1242,Meena Iyer,Female ,41,chennai,,2513.5,1,Credit Card
+C1308,Sneha Iyer,Female,22,Kolkata,16/02/2022,"$2,325",1,Credit Card
+C1289,Manoj Reddy,F,57,KOLKATA,2024-03-14,2943.5,5,Credit Card
+C1445,Priya Das,,,MUMBAI,"June 01, 2023",2099,2,Credit Card
+C1048,Sneha Kumar,F,43,Kolkata ,2022-06-09,"$2,727",2,upi
+C1414,Lakshmi Sharma,female,35,Bengaluru,2023-09-14,3210,2,UPI
+C1421,Manoj Sharma,Female ,45,hyderabad,2023-05-25,"$2,954",1,UPI
+C1141,Ravi Patel,MALE,20,Delhi ,2024-06-02,3284.5,4,UPI
+C1223,Divya Menon,F,56,HYDERABAD,19/10/2022,3043.5,4,credit card
+C1352,Rahul Singh,Female,41,mumbai,10/05/2024,2512.5,4,debit card
+C1183,Meena Nair,Female,59,Chennai,2023-07-20,"$2,787",2,debit card
+C1331,Aarav Iyer,FEMALE,67,mumbai,"May 31, 2024","$3,128",1,CASH
+C1488,Priya Singh,male,,Chennai ,"August 10, 2023",3166,2,debit card
+C1467,Meena Menon,MALE,42,Hyderabad,"June 17, 2022",3895,2,debit card
+C1160,Divya Reddy,female,50,Mumbai,,2267,4,Debit Card
+C1336,Ravi Sharma,F,66,Kolkata,2023-06-19,3527.5,3,CASH
+C1400,Aarav Nair, Male,45,hyderabad,20/04/2024,$532,4,debit card
+C1219,Priya Nair,Female,44,Kolkata,"May 01, 2024",2802.5,5,UPI
+C1099,Divya Menon,Female,54,Bengaluru,2024-06-10,"$2,830",1,credit card
+C1380,Rahul Singh,Female ,38,mumbai,08/06/2022,2576.5,4,Cash
+C1235,Pooja Gupta,MALE,59,Kolkata,"July 23, 2022","$3,153",2,Cash
+C1458,Vikram Das,M,,Bengaluru ,"March 02, 2022",1203,5,credit card
+C1492,Anjali Kumar,Male,32,HYDERABAD,21/02/2024,"$2,088",2,UPI
+C1117,Meena Das,female,44,Bengaluru ,06/06/2023,720,3,credit card
+C1341,Kavya Menon,male,23,Chennai ,16/07/2022,"$4,815",4,Cash
+C1001,Ravi Patel,FEMALE,31,chennai,"April 27, 2024",,3,Debit Card
+C1113,Suresh Singh,M,54,Kolkata ,12/06/2023,750000,3,upi
+C1310,Arjun Patel,female,30,kolkata,2024-06-26,3210,1,Credit Card
+C1174,Rahul Reddy,Male,55,DELHI,"April 21, 2022","$3,462",5,UPI
+C1253,Vikram Iyer,FEMALE,38,CHENNAI,"February 02, 2024","$3,050",2,Debit Card
+C1485,Karthik Patel, Male,59,Bengaluru,"March 11, 2023",2563.5,,Cash
+C1455,Suresh Reddy,Male,38,Mumbai,"July 31, 2022",1689,1,debit card
+C1440,Priya Gupta,FEMALE,26,Mumbai,2024-02-27,"$1,456",4,UPI
+C1184,Aarav Das,Female,36,Mumbai,2023-01-21,3633.5,2,credit card
+C1165,Vikram Nair,male,38,Mumbai ,"July 14, 2023",3000.5,3,debit card
+C1447,Pooja Kumar,Female ,65,DELHI,"July 09, 2023","$2,753",1,Cash
+C1372,Suresh Nair,Female,49,delhi,"August 09, 2022",3823,4,Debit Card
+C1274,Vikram Kumar,FEMALE,57,Chennai,08/10/2022,"$2,750",2,Credit Card
+C1192,Aarav Reddy,male,52,Delhi ,2023-12-29,3343,2,Credit Card
+C1000,Priya Das, Male,45,Kolkata,"December 10, 2023",1578.5,3,Debit Card
+C1054,Meena Das,Male,41,delhi,2024-03-31,3063,2,CASH
+C1375,Kavya Reddy,Female ,24,Delhi,"June 15, 2023",1688.5,2,Cash
+C1028,Vikram Reddy,female,19,HYDERABAD,2024-01-01,2273.5,1,Credit Card
+C1206,Karthik Reddy,female,69,KOLKATA,2022-07-22,"$1,650",2,upi
+C1383,Anjali Patel, Male,62,Chennai ,"September 11, 2023",3445.5,1,Debit Card
+C1405,Aarav Gupta,male,30,bengaluru,28/07/2022,3913,5,CASH
+C1049,Ravi Reddy,male,18,Hyderabad,2022-06-17,1236,,credit card
+C1350,Vikram Kumar,Male,22,Kolkata ,2022-05-20,"$2,056",5,Credit Card
+C1020,Rahul Das,Male,62,Delhi ,2022-12-26,3193.5,5,upi
+C1293,Pooja Sharma,Male,32,chennai,"February 17, 2023",2451.5,4,UPI
+C1176,Karthik Patel,MALE,25,hyderabad,"April 07, 2022",,3,UPI
+C1335,Kavya Kumar,Female ,25,Hyderabad ,2022-05-12,"$2,902",4,Debit Card
+C1379,Rahul Das,female,23,chennai,15/03/2022,"$2,058",5,credit card
+C1033,Manoj Nair,MALE,27,Hyderabad ,"January 26, 2024",1774,2,credit card
+C1171,Anjali Singh,F,47,BENGALURU,01/04/2022,4486,2,upi
+C1289,Manoj Reddy,F,57,KOLKATA,2024-03-14,2943.5,5,Credit Card
+C1007,Pooja Das,female,42,bengaluru,23/03/2023,2256,1,Debit Card
+C1318,Sneha Iyer,Female,25,CHENNAI,08/05/2023,3318.5,5,Cash
+C1031,Divya Menon,male,18,,2022-12-15,180000,4,UPI
+C1152,Vikram Reddy,Female,20,,2022-04-19,"$1,557",2,Cash
+C1106,Suresh Patel,M,25,Bengaluru,"November 08, 2022",4050,2,credit card
+C1413,Ravi Gupta,FEMALE,,Chennai ,04/11/2022,1705,3,CASH
+C1316,Arjun Nair,FEMALE,30,KOLKATA,"February 03, 2022","$1,519",2,Credit Card
+C1258,Manoj Sharma,female,47,HYDERABAD,"June 04, 2022",4100,2,Credit Card
+C1474,Kavya Iyer,Female ,47,BENGALURU,2024-06-02,4140,5,UPI
+C1337,Anjali Das,M,33,KOLKATA,,3582.5,3,UPI
+C1479,Kavya Patel,Female,59,bengaluru,2022-03-31,"$2,282",5,debit card
+C1398,Kavya Patel,Male,56,KOLKATA,2023-09-19,"$2,678",2,credit card
+C1423,Rahul Sharma,F,40,kolkata,04/12/2023,"$2,538",,UPI
+C1480,Rahul Patel,male,52,kolkata,"May 12, 2024",1638.5,4,UPI
+C1422,Aarav Sharma,female,60,chennai,18/04/2024,"$1,871",2,Debit Card
+C1119,Karthik Kumar,Female,69,Chennai ,2024-03-15,"$2,551",3,CASH
+C1256,Lakshmi Gupta,,36,,2022-04-28,"$3,382",3,Cash
+C1249,Manoj Patel,Female ,55,Mumbai ,23/04/2022,"$250,000",2,Credit Card
