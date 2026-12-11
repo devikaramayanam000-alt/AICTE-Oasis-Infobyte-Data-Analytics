@@ -1,0 +1,152 @@
+None
+Loaded: /mnt/data/task3_source/messy_customer_data.csv
+  Customer_ID           Name   Gender   Age        City       Signup_Date Purchase_Amount  Rating Payment_Method
+0       C1027   Meena Sharma        M  25.0   hyderabad        19/12/2023          $2,528     NaN            upi
+1       C1436    Priya Reddy   Female  37.0   Hyderabad        27/02/2024            3135     4.0            upi
+2       C1271    Sneha Reddy     male  37.0     kolkata    March 19, 2022            2636     5.0     Debit Card
+3       C1180  Lakshmi Gupta        F  67.0  Bengaluru      June 15, 2024          $2,184     4.0    credit card
+4       C1299     Ravi Kumar     Male  45.0         NaN        17/09/2022             NaN     5.0     debit card
+5       C1239     Ravi Reddy     Male  28.0      Mumbai  January 09, 2023            2656     3.0           CASH
+6       C1479    Kavya Patel   Female  59.0   bengaluru        2022-03-31          $2,282     5.0     debit card
+7       C1081    Arjun Patel  Female   29.0    Chennai         2022-05-27            2084     4.0    credit card
+8       C1247  Karthik Patel   Female  37.0     Chennai        25/04/2024          2582.5     NaN    Credit Card
+9       C1136    Rahul Menon   FEMALE  26.0       delhi        18/08/2023          3066.5     2.0    Credit Card
+Shape (rows, columns): (525, 9)
+
+DATA QUALITY REPORT
+                   dtype  nulls  null_%  unique_values
+Customer_ID       object      0     0.0            500
+Name              object      0     0.0            154
+Gender            object     22     4.2             10
+Age              float64     42     8.0             57
+City              object     28     5.3             26
+Signup_Date       object     16     3.0            452
+Purchase_Amount   object     32     6.1            452
+Rating           float64     40     7.6              5
+Payment_Method    object     20     3.8              8
+Exact duplicate rows: 20
+GENDER values:
+ Gender
+Female     56
+female     56
+Female     53
+MALE       53
+ Male      51
+FEMALE     50
+Male       49
+F          46
+M          46
+male       43
+NaN        22
+Name: count, dtype: int64 
+
+CITY values:
+ City
+NaN           28
+Delhi         27
+Bengaluru     24
+mumbai        24
+Kolkata       24
+delhi         24
+Chennai       23
+DELHI         23
+bengaluru     23
+Kolkata       22
+Hyderabad     21
+Bengaluru     21
+CHENNAI       21
+KOLKATA       21
+Hyderabad     20
+Mumbai        20
+HYDERABAD     20
+hyderabad     19
+kolkata       19
+chennai       19
+Chennai       19
+Delhi         19
+Mumbai        17
+BENGALURU     14
+MUMBAI        11
+DELHI          1
+BENGALURU      1
+Name: count, dtype: int64 
+
+PAYMENT values:
+ Payment_Method
+credit card    79
+UPI            74
+Credit Card    71
+CASH           60
+Debit Card     57
+Cash           56
+upi            54
+debit card     54
+NaN            20
+Name: count, dtype: int64 
+
+Sample SIGNUP_DATE values: ['2024-06-02', '2022-07-23', 'June 29, 2024', '2022-07-24', '16/02/2023', '2022-06-08']
+Sample PURCHASE_AMOUNT values: ['4242', '$2,830', '2827', '3206', '200', '3158.5']
+
+AGE range check:
+count    483.000000
+mean      45.331263
+std       47.383029
+min       -5.000000
+25%       30.000000
+50%       42.000000
+75%       57.000000
+max      999.000000
+Name: Age, dtype: float64
+{'Row count': 525, 'Total null cells': 200, 'Duplicate rows': 20, 'Columns with correct dtype': '5 of 9'}
+Gender: {'Female': 261, 'Male': 242}
+City: {'Delhi': 94, 'Kolkata': 86, 'Bengaluru': 83, 'Chennai': 82, 'Hyderabad': 80, 'Mumbai': 72}
+Payment: {'Credit Card': 150, 'UPI': 128, 'Cash': 116, 'Debit Card': 111}
+Signup_Date dtype: datetime64[ns] | earliest: 2022-01-03 | latest: 2024-06-29
+
+**Observations**
+- Exact duplicates in the raw file: **20**.
+- Duplicates after standardising: **25** (so **5 hidden duplicates** were revealed by cleaning the text first).
+- Rows: **525 → 500** (removed **25** duplicate rows).
+
+Impossible ages found: [-5.0, 0.0, 150.0, 250.0, 999.0]
+Age range now: 18.0 to 69.0
+Nulls BEFORE filling:
+Gender             20
+Age                45
+City               25
+Signup_Date        15
+Purchase_Amount    30
+Rating             35
+Payment_Method     20
+
+Rows dropped because Signup_Date was missing: 15
+Total nulls AFTER: 0
+Age              allowed range:       -6.5 to       93.5   outliers: 0
+Purchase_Amount  allowed range:      290.5 to     4702.5   outliers: 16
+Rating           allowed range:       -1.0 to        7.0   outliers: 0
+Max amount BEFORE capping: 999999.0
+Rows capped: 16 (of which 6 were huge, above 10,000, clearly typing mistakes)
+Max amount AFTER capping: 4702.5
+                      dtype now expected
+Customer_ID              object     text
+Name                     object     text
+Gender                   object     text
+Age                       int64      int
+City                     object     text
+Signup_Date      datetime64[ns]     date
+Purchase_Amount         float64    float
+Rating                    int64      int
+Payment_Method           object     text
+                           Before cleaning After cleaning
+Row count                              525            485
+Total null cells                       200              0
+Duplicate rows                          20              0
+Columns with correct dtype          5 of 9         9 of 9
+Saved clean_customer_data.csv with 485 rows and 9 columns
+Nulls in saved file: 0
+  Customer_ID           Name  Gender  Age       City Signup_Date  Purchase_Amount  Rating Payment_Method
+0       C1027   Meena Sharma    Male   25  Hyderabad  2023-12-19           2528.0       3            UPI
+1       C1436    Priya Reddy  Female   37  Hyderabad  2024-02-27           3135.0       4            UPI
+2       C1271    Sneha Reddy    Male   37    Kolkata  2022-03-19           2636.0       5     Debit Card
+3       C1180  Lakshmi Gupta  Female   67  Bengaluru  2024-06-15           2184.0       4    Credit Card
+4       C1299     Ravi Kumar    Male   45    Unknown  2022-09-17           2550.5       5     Debit Card
